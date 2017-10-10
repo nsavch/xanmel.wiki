@@ -7,6 +7,7 @@ The most basic concept for this article is the definition of vector. Vector is s
 Vectors can be added one to another. A sum of vectors is another vector, pointing between the two summed vectors.
 
 > Fig 1. A graphical representation of a vector sum.
+>
 > ![](https://portal.exe.pub/maps/strafe-jumping/fig1.png)
 
 ## Vector components (projections)
