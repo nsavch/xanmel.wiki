@@ -34,14 +34,13 @@ As we mentioned earlier, speed is a vector. It has a value and a direction. So t
 
 ## Vectors in Quake
 
-Each quake character has its own speed. As you could guess, the speed is a vector, because the player can move in any direction he wants. Also the speed constantly changes, so the player has got a vector acceleration as well. Also there is a looking direction of each player, which isn't the same as the speed direction. You can look around while flying without changing your speed. Note, that the looking direction isn't a vector, it has no value, just a direction.
+All quake characters can move in any direction - that's why we love that game. So as you could guess, the speed of each character is a vector. Also the speed constantly changes (both its value and direction), so the player has got an acceleration vector as well. Also there is a looking direction of each player, which isn't the same as the speed direction. You can look around while flying without changing your speed.
 
-The looking direction is controlled by the mouse, the acceleration is controlled by the WASD keys. The speed isn't directly controlled by the player, but rather calculated using the provided acceleration and looking direction.
+The looking direction is controlled by the mouse, the acceleration is controlled by the WASD keys. The speed isn't directly controlled by the player, but is rather calculated using the provided acceleration and looking direction.
 
-HERE GOES STRAIGHT ACCEL
-HERE GOES 90-degree strafe ACCEL
-HERE GOES 45 degree strafe ACCEL
-HERE GOES BACKWARDS ACCEL
+> All possible accelerations you can apply with a fixed looking direction. You can accelerate in 8 directions. The absolute value is the same for all 8 directions.
+>
+> ![](http://xon.teichisma.info/maps/strafe-jumping/fig4.png)
 
 ## Restrictions of the Quake Engine
 
