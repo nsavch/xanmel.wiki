@@ -14,7 +14,7 @@ Imagine a heavy box which you and your friend are pushing. If you both push it i
 >
 > ![](https://portal.exe.pub/maps/strafe-jumping/fig1.png)
 
-## Vector components (projections)
+## Vector projections
 
 Imagine a situation when you are going to a grocery store. Suddenly you notice a pretty girl, and change your direction towards her. Let's think if you are still getting closer to the store, and how fast are closing to (or moving away from) it.
 
@@ -34,7 +34,7 @@ As we mentioned earlier, speed is a vector. It has a value and a direction. So t
 
 ## Vectors in Quake
 
-All quake characters can move in any direction - that's why we love that game. So as you could guess, the speed of each character is a vector. Also the speed constantly changes (both its value and direction), so the player has got an acceleration vector as well. Also there is a looking direction of each player, which isn't the same as the speed direction. You can look around while flying without changing your speed.
+All quake characters can move in any direction - that's why we love that game. So as you could guess, the speed of each character is a vector. Also the speed constantly changes (both its value and direction), so the player has got an acceleration vector as well. Each player has also a looking direction, which isn't always the same as the speed direction, as you can look around while flying without changing your speed.
 
 The looking direction is controlled by the mouse, the acceleration is controlled by the WASD keys. The speed isn't directly controlled by the player, but is rather calculated using the provided acceleration and looking direction.
 
@@ -44,11 +44,15 @@ The looking direction is controlled by the mouse, the acceleration is controlled
 
 ## Restrictions of the Quake Engine
 
-The Quake Engine has a very interesting system of movement restrictions. It never checks the absolute value of the speed, but it restricts the acceleration. Acceleration can only be applied if the speed in the direction of acceleration is less than 320 qu/s (360 qu/s in cpm and xonotic). Let's see some examples of that.
+The quake engine has an interesting system of restricting player velocity. It has no hard limit for the speed, but applies acceleration which the player requests only if a specific condition is met. The condition is simple, and it's very important to understand it. The acceleration is applied **ONLY** if the value of the speed projection on the acceleration direction is lower than the maximum speed (320 qu/s in original quake 3, 360 qu/s in cpm/xonotic). If the velocity direction and the acceleration direction are the same you can just accelerate to 360 qu/s and no more. But if the directions differ that's when interesting things happen.
 
->
+> Fig 5. In case of W-only bunny hopping the acceleration direction and moving direction are the same. So the speed projection on the acceleration direction has the same value as the original speed. So when you reach max speed, no acceleration is applied. In case of W+D strafe jumping there is a big angle between velocity direction and acceleration direction, so even if the speed is higher than the max speed, its projection max be lower than the max value, and the acceleration is applied.
 >
 > ![](http://xon.teichisma.info/maps/strafe-jumping/fig5.png)
+
+> Fig 6. D-strafe accel, which most players use on slick maps.
+>
+> ![](http://xon.teichisma.info/maps/strafe-jumping/fig6.png)
 
 ## Exploiting the restrictions
 
