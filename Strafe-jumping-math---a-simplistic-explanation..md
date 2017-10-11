@@ -2,13 +2,15 @@ Note: this is is an (over)-simplified explanation, lacking any mathematical stri
 
 ## Vectors
 
-The most basic concept for this article is the definition of vector. Vector is something that has size (absolute value) and direction. For example, speed is a vector - it has a numerical value (60 mph) and a direction where the thing moves. Weight isn't a vector, while it has a numerical value it's not directed anywhere. Values without directions are called scalars.
+The most basic concept for this article is the definition of vector. Vector is something that has size (absolute value) and direction. For example, speed is a vector - it has a numerical value (like 60 mph) and a direction where the thing moves. Values without directions are called scalars. For example, weight is a scalar, while it has a numerical value it's not directed anywhere.
 
 ## Vector addition
 
-Vectors can be added one to another. A sum of vectors is another vector, pointing between the two summed vectors.
+Vectors can be added one to another. A sum of vectors is another vector, pointing between the two summed vectors. The absolute value of the result depends on the values of items and the angle between them. The lower the angle is, the bigger will be the value of the result.
 
-> Fig 1. A graphical representation of a vector sum.
+Imagine a heavy box which you and your friend are pushing. If you both push it in one direction, the forces which you apply will just sum up. If you push into different directions, then the resulting force will be lower and will be directed in the middle between the applied directions.
+
+> Fig 1. A graphical representation of a vector sum. Vectors a and b added one to another
 >
 > ![](https://portal.exe.pub/maps/strafe-jumping/fig1.png)
 
@@ -16,7 +18,7 @@ Vectors can be added one to another. A sum of vectors is another vector, pointin
 
 Imagine a situation when you are going to a grocery store. Suddenly you notice a pretty girl, and change your direction towards her. Let's think if you are still getting closer to the store, and how fast are closing to (or moving away from) it.
 
-HERE GOES FIGURE OF VECTOR PROJECTION 
+> ![](http://xon.teichisma.info/maps/strafe-jumping/fig2.png)
 
 ## Velocity and acceleration
 
