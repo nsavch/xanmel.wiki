@@ -56,4 +56,4 @@ The quake engine has an interesting system of restricting player velocity. It ha
 
 ## Exploiting the restrictions
 
-Well, shouldn't be it obvious how the restriction can be exploited? The idea is to apply your acceleration into a proper direction, to keep the velocity projection on the acceleration direction below 320 qu/s. How to maintain such an acceleration is a topic of further discussion.
+Well, shouldn't be it obvious how the restriction can be exploited? The idea is to apply your acceleration into a proper direction, to keep the velocity projection on the acceleration direction below 320/360 qu/s. How to maintain such an acceleration is a topic of further discussion.
