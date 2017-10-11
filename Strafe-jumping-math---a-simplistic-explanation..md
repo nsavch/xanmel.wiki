@@ -1,8 +1,10 @@
-Note: this is is an (over)-simplified explanation, lacking any mathematical strictness.
+Note: this is is an (over)-simplified explanation, lacking any mathematical strictness. If you are familiar with vectors and operations with them, skip first three sections. 
 
 ## Vectors
 
 The most basic concept for this article is the definition of vector. Vector is something that has size (absolute value) and direction. For example, speed is a vector - it has a numerical value (60 mph) and a direction where the thing moves. Weight isn't a vector, while it has a numerical value it's not directed anywhere. Values without directions are called scalars.
+
+## Vector addition
 
 Vectors can be added one to another. A sum of vectors is another vector, pointing between the two summed vectors.
 
