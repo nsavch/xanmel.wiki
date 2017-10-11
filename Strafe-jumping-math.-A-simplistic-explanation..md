@@ -18,6 +18,10 @@ Imagine a heavy box which you and your friend are pushing. If you both push it i
 
 Imagine a situation when you are going to a grocery store. Suddenly you notice a pretty girl, and change your direction towards her. Let's think if you are still getting closer to the store, and how fast are closing to (or moving away from) it.
 
+If the girl and the store are located at the same direction, then of course the speed of your approach to the store won't change. But if there is an angle between the direction to the girl and the direction to the store, then your speed towards the store will decrease. If the angle is 90 degrees, then you won't be closing to the store at all, and if the angle is more than 90 degrees then you'll walk away from the store.
+
+> Fig 2. Projecting a speed vector to another direction. If the angle between the original direction, and the projection direction is low, then the value of the projected vector is almost the same as the value of the original vector. If the angle is high, then the value of the projection will be almost zero. 
+>
 > ![](http://xon.teichisma.info/maps/strafe-jumping/fig2.png)
 
 ## Velocity and acceleration
