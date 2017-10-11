@@ -26,9 +26,11 @@ If the girl and the store are located at the same direction, then of course the 
 
 ## Velocity and acceleration
 
-As we mentioned earlier, speed is a vector. It has value and direction. So there are two ways of how the speed can be changed - direction change and value change. Both the direction and the value can be changed at the same time, or one of them can stay the same. The difference of the speed change is called acceleration. As acceleration has its own direction and value, it's also a vector. So knowing the initial speed and the acceleration we can easily calculate the resulting speed using the vector sum operation we defined earlier:
+As we mentioned earlier, speed is a vector. It has a value and a direction. So there are two ways of how the speed can be changed - direction change and value change. Both the direction and the value can be changed at the same time, or one of them can stay the same. The difference of the speed change per some time period is called acceleration. As the acceleration has its own direction and value, it's also a vector. So knowing the initial speed and the acceleration we can easily calculate the resulting speed using the vector sum operation we defined earlier:
 
-HERE GOES FIGURE OF SPEED CHANGE
+> Adding some acceleration. Note that the resulting speed v' turned bit right compared to the original speed v. This means that the moving thing won't go straight, but start turning.
+>
+> ![](http://xon.teichisma.info/maps/strafe-jumping/fig3.png)
 
 ## Vectors in Quake
 
