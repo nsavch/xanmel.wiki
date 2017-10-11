@@ -44,13 +44,11 @@ The looking direction is controlled by the mouse, the acceleration is controlled
 
 ## Restrictions of the Quake Engine
 
-The Quake Engine has a very interesting system of movement restrictions. It never checks the absolute value of the speed, but it restricts the acceleration. Acceleration can only be applied if the speed in the direction of acceleration is less than 320 qu/s. Let's see some examples of that.
+The Quake Engine has a very interesting system of movement restrictions. It never checks the absolute value of the speed, but it restricts the acceleration. Acceleration can only be applied if the speed in the direction of acceleration is less than 320 qu/s (360 qu/s in cpm and xonotic). Let's see some examples of that.
 
-HERE GOES W-bunny hopping example
-
-HERE GOES WRONG ANGLE STRAFING EXAMPLE
-
-HERE GOES PROPER ANGLE STRAFING EXAMPLE
+>
+>
+> ![](http://xon.teichisma.info/maps/strafe-jumping/fig5.png)
 
 ## Exploiting the restrictions
 
